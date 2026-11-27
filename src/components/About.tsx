@@ -25,14 +25,14 @@ export default function About() {
               {...fadeUp(0)}
               className="text-[#2563EB] text-[11px] font-bold tracking-[0.22em] uppercase mb-5"
             >
-              Quienes somos
+              Quiénes somos
             </motion.p>
 
             <motion.h2
               {...fadeUp(0.1)}
               className="text-[clamp(2.2rem,4vw,3.2rem)] font-bold text-[#0F2044] leading-[1.1] mb-7"
             >
-              Mas de 20 años<br />
+              Más de 20 años<br />
               transformando<br />
               sonrisas
             </motion.h2>
@@ -41,9 +41,9 @@ export default function About() {
               {...fadeUp(0.2)}
               className="text-[#6B7280] text-lg leading-relaxed mb-10 max-w-[440px]"
             >
-              Combinamos tecnologia moderna con atencion personalizada para ofrecerte
+              Combinamos tecnología moderna con atención personalizada para ofrecerte
               el mejor cuidado dental. Cada tratamiento es adaptado a tus necesidades
-              especificas y a tu presupuesto.
+              específicas y a tu presupuesto.
             </motion.p>
 
             {/* Info cards */}
@@ -52,10 +52,10 @@ export default function About() {
                 <div className="w-1 shrink-0 self-stretch bg-[#2563EB] rounded-full" />
                 <div>
                   <div className="text-lg font-bold text-[#9CA3AF] tracking-[0.18em] uppercase mb-0.5">
-                    Ubicacion
+                    Ubicación
                   </div>
                   <div className="text-md text-[#374151] leading-snug">
-                    Km 19.5 Carretera a El Salvador, Tecniscan Plaza Minuto, Clinica 6
+                    Km 19.5 Carretera a El Salvador, Tecniscan Plaza Minuto, Clínica 6
                   </div>
                 </div>
               </div>
@@ -69,7 +69,7 @@ export default function About() {
                   <div className="text-md text-[#374151] leading-snug">
                     Lunes a Viernes &nbsp;8:30 – 18:00
                     <br />
-                    Sabado &nbsp;9:00 – 12:00
+                    Sábado &nbsp;9:00 – 12:00
                   </div>
                 </div>
               </div>
@@ -94,7 +94,7 @@ export default function About() {
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2.5 bg-[#0F2044] text-white text-sm font-semibold px-6 py-3 rounded-md hover:bg-[#1a3a6e] transition-colors"
             >
-              Escribenos por WhatsApp
+              Escríbenos por WhatsApp
             </motion.a>
           </div>
 
@@ -115,11 +115,11 @@ export default function About() {
                 allowFullScreen
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                title="Ubicacion Punto Dental"
+                title="Ubicación Punto Dental"
               />
             </div>
             <p className="text-[12px] text-[#9CA3AF] text-center">
-              Km 19.5 Carretera a El Salvador, Tecniscan Plaza Minuto, Clinica 6
+              Km 19.5 Carretera a El Salvador, Tecniscan Plaza Minuto, Clínica 6
             </p>
           </motion.div>
 

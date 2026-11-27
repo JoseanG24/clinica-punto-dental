@@ -5,9 +5,9 @@ import { motion } from "framer-motion";
 const reasons = [
   {
     number: "20+",
-    label: "anos",
+    label: "años",
     title: "Experiencia comprobada",
-    desc: "Dos decadas atendiendo a miles de pacientes en Guatemala con los mas altos estandares de calidad.",
+    desc: "Dos décadas atendiendo a miles de pacientes en Guatemala con los más altos estándares de calidad.",
   },
   {
     number: "5,000+",
@@ -18,14 +18,14 @@ const reasons = [
   {
     number: "100%",
     label: "personalizado",
-    title: "Atencion a tu medida",
-    desc: "Cada plan de tratamiento se disena segun tus necesidades, tiempo y presupuesto. Sin genericos.",
+    title: "Atención a tu medida",
+    desc: "Cada plan de tratamiento se diseña según tus necesidades, tiempo y presupuesto. Sin genéricos.",
   },
   {
     number: "5",
     label: "especialidades",
     title: "Equipo especializado",
-    desc: "Contamos con profesionales en ortodoncia, implantologia, periodoncia y estetica dental.",
+    desc: "Contamos con profesionales en ortodoncia, implantología, periodoncia y estética dental.",
   },
 ];
 
@@ -41,7 +41,7 @@ export default function WhyUs() {
             viewport={{ once: true }}
             className="text-[#93B4F0] text-[11px] font-bold tracking-[0.22em] uppercase mb-5"
           >
-            Por que elegirnos
+            Por qué elegirnos
           </motion.p>
           <motion.h2
             initial={{ opacity: 0, y: 20 }}
@@ -89,7 +89,7 @@ export default function WhyUs() {
           className="mt-12 flex flex-col sm:flex-row items-center justify-between gap-6 border-t border-white/10 pt-10"
         >
           <p className="text-white/50 text-sm max-w-md">
-            Tecnologia de vanguardia, planes de pago flexibles y horarios que se
+            Tecnología de vanguardia, planes de pago flexibles y horarios que se
             adaptan a tu vida. Todo en un solo lugar.
           </p>
           <a

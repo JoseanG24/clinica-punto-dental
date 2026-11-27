@@ -144,7 +144,7 @@ export default function Doctor() {
             </div>
 
             <p className="text-[12px] text-[#9CA3AF] text-center">
-              Galeria de trabajos — Dr. Ervin Guzmán Morales
+              Galería de trabajos — Dr. Ervin Guzmán Morales
             </p>
           </motion.div>
         </div>

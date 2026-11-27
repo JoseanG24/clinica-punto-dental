@@ -14,7 +14,7 @@ const faqs = [
   },
   {
     q: "¿Qué incluye la primera evaluación?",
-    a: "Diágnostico completo, radiografías digitales de toda el área bucal, fotografías, y escaneo digital",
+    a: "Diagnóstico completo, radiografías digitales de toda el área bucal, fotografías, y escaneo digital",
   },
   {
     q: "¿Qué especialidades manejan?",

@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 
 const info = [
   {
-    label: "Telefono",
+    label: "Teléfono",
     value: "+502 5208 4159",
     sub: "Llama o escribe por WhatsApp",
     href: "tel:+50252084159",
@@ -16,15 +16,15 @@ const info = [
     href: "mailto:puntodentalgt@gmail.com",
   },
   {
-    label: "Direccion",
-    value: "Tecniscan Plaza Minuto, Clinica 6",
+    label: "Dirección",
+    value: "Tecniscan Plaza Minuto, Clínica 6",
     sub: "Km 19.5 Carretera a El Salvador",
     href: "https://maps.google.com/?q=Tecniscan+Plaza+Minuto+Guatemala",
   },
   {
     label: "Horario",
     value: "Lun – Vie 8:30 – 18:00",
-    sub: "Sab 9:00 – 12:00 · Dom cerrado",
+    sub: "Sáb 9:00 – 12:00 · Dom cerrado",
     href: null,
   },
 ];
@@ -53,7 +53,7 @@ export default function Contact() {
               transition={{ delay: 0.1 }}
               className="text-[clamp(2rem,4vw,3rem)] font-bold text-white leading-tight mb-6"
             >
-              Estamos aqui<br />
+              Estamos aquí<br />
               para ayudarte
             </motion.h2>
             <motion.p
@@ -63,7 +63,7 @@ export default function Contact() {
               transition={{ delay: 0.2 }}
               className="text-white/50 text-sm leading-relaxed mb-10 max-w-sm"
             >
-              Agenda tu consulta de evaluacion gratuita. Nuestro equipo te orientara
+              Agenda tu consulta de evaluación gratuita. Nuestro equipo te orientará
               sobre el mejor plan de tratamiento para ti.
             </motion.p>
 
